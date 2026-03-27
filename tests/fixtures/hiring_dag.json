@@ -1,0 +1,6 @@
+[
+  ["gender", "experience_years"],
+  ["gender", "hired"],
+  ["education_level", "hired"],
+  ["experience_years", "hired"]
+]
